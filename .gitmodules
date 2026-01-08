@@ -1,0 +1,24 @@
+[submodule "prismarine-physics"]
+	path = prismarine-physics
+	url = https://github.com/mc-zuri/node-prismarine-physics.git
+	branch = bedrock
+[submodule "mineflayer"]
+	path = mineflayer
+	url = https://github.com/mc-zuri/node-mineflayer.git
+	branch = bedrock
+[submodule "prismarine-registry"]
+	path = prismarine-registry
+	url = https://github.com/mc-zuri/node-prismarine-registry.git
+	branch = bedrock
+[submodule "prismarine-viewer"]
+	path = prismarine-viewer
+	url = https://github.com/mc-zuri/node-prismarine-viewer.git
+	branch = bedrock
+[submodule "prismarine-chunk"]
+	path = prismarine-chunk
+	url = https://github.com/mc-zuri/node-prismarine-chunk.git
+	branch = bedrock
+[submodule "minecraft-data"]
+	path = minecraft-data
+	url = https://github.com/mc-zuri/node-minecraft-data.git
+	branch = bedrock
