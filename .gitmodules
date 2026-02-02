@@ -22,3 +22,7 @@
 	path = minecraft-data
 	url = https://github.com/mc-zuri/node-minecraft-data.git
 	branch = bedrock
+[submodule "prismarine-block"]
+	path = prismarine-block
+	url = https://github.com/mc-zuri/node-prismarine-block.git
+	branch = bedrock
